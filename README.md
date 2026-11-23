@@ -1,4 +1,4 @@
-# Kodnik — lokalny agent AI do programowania na Windows
+# Kodnik — lokalny agent AI do programowania
 
 Kodnik pracuje na lokalnych modelach AI i plikach projektu na Twoim komputerze. Pozwala tworzyć programy, edytować istniejący kod, analizować pliki, naprawiać błędy i wykonywać polecenia w terminalu.
 
