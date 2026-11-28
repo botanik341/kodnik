@@ -1,13 +1,13 @@
 {
-  "version": "2026.11.28",
-  "build": "2026-11-28",
+  "version": "2026.11.29",
+  "build": "2026-11-29",
   "title": "Kodnik",
   "message": "Dostępna jest nowa wersja Kodnika.",
-  "download_url": "https://kodnik-fulfillment.ujot.workers.dev/updates/download/2026.11.28",
+  "download_url": "https://kodnik-fulfillment.ujot.workers.dev/updates/download/2026.11.29",
   "download_mode": "installer",
-  "sha256": "f7f6e50e14033c171a96ac8761a105114e618b985843ed5b22d03552670711d4",
+  "sha256": "554933a21e6689e3cf096334188461e86774cd25adf839a3ce9091e655cf4b22",
   "required": false,
   "changelog": [
-    "Czat: pole wiadomości ma stabilną wysokość — nie podskakuje już po każdej wpisanej literze; rośnie tylko przy realnym zawinięciu tekstu."
+    "Czat: tylko poprawka pola wiadomości — zaokrąglone rogi nie „budują się” już przy dodawaniu nowej linii."
   ]
 }
